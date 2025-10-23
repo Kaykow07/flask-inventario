@@ -1,0 +1,15 @@
+# Entorno virtual
+venv/
+*.pyc
+
+# Caché de Python
+__pycache__/
+
+# Archivos de Flask-SQLAlchemy / SQLite
+instance/
+*.db
+!aplicacion/inventario.db # Si mantienes el DB ahí, ignóralo. O mejor:
+inventario.db
+
+# Variables de entorno (¡NUNCA subir secretos!)
+.env
